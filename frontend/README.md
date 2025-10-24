@@ -17,3 +17,5 @@ No
 
 # Executar o Projeto
 npm run dev
+
+# Dependencia para uscar url
